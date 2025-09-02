@@ -1,0 +1,17 @@
+{
+  "name": "todo-compliments",
+  "version": "0.0.1",
+  "description": "A simple todo application with a compliments feature",
+  "author": "Palcimer",
+  "license": "MIT",
+  "이 아래로": "더 알아보고 수정 필요",
+  "private": true,
+  "packageManager": "pnpm@10.7.1",
+  "scripts": {
+    "dev": "docker compose up --build",
+    "down": "docker compose down -v",
+    "logs": "docker compose logs -f",
+    "fmt": "pnpm -r format",
+    "lint": "pnpm -r lint"
+  }
+}

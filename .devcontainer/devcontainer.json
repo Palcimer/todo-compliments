@@ -1,0 +1,16 @@
+{
+    "dockerComposeFile": "../compose.yaml",
+    "service": "devcontainer",
+    "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+    "runServices": ["devcontainer", "db", "backend", "frontend"],
+    "extensions": [],
+    "settings": {
+        "extensions.autoCheckUpdates": false,
+        "extensions.autoUpdate": false
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": []
+        }
+    }
+}
